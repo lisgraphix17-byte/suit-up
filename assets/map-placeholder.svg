@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Map placeholder">
+  <rect width="1200" height="600" fill="#111" />
+  <rect x="60" y="60" width="1080" height="480" fill="#0b0b0b" stroke="#2a2a2a" stroke-width="2" />
+  <g fill="#2a2a2a">
+    <circle cx="360" cy="240" r="12" />
+    <circle cx="760" cy="330" r="12" />
+    <circle cx="540" cy="360" r="12" />
+  </g>
+  <g stroke="#2a2a2a" stroke-width="3">
+    <path d="M200 200 L500 260 L700 220 L1000 300" fill="none" />
+    <path d="M240 360 L480 420 L760 380" fill="none" />
+  </g>
+  <text x="120" y="520" font-family="'Space Grotesk', Arial, sans-serif" font-size="36" fill="#f2f2f2" letter-spacing="4">MAP PLACEHOLDER</text>
+</svg>

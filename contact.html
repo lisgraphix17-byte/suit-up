@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suit UP! | Visit & Contact</title>
+  <meta name="description" content="Visit Suit UP! on Dansoman High St, Accra, Ghana. Book a fitting or contact us." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="Suit UP! Home">SUIT UP!</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="collections.html">Collections</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Visit &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section-dark">
+      <div class="container reveal">
+        <div class="eyebrow">Visit &amp; Contact</div>
+        <h1>Visit &amp; Contact</h1>
+        <p class="lede">Find us in Dansoman and book your next fitting.</p>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container split">
+        <div class="contact-card reveal">
+          <h2>Suit UP!</h2>
+          <p>Dansoman High St, Accra, Ghana</p>
+          <p>Phone/WhatsApp: +233 20 910 5097</p>
+          <div class="btn-group">
+            <a class="btn" href="tel:+233209105097">Call Now</a>
+            <a class="btn" href="https://wa.me/233209105097" target="_blank" rel="noopener">WhatsApp Us</a>
+            <a class="btn" href="https://www.google.com/maps/search/Dansoman+High+St+Accra+Ghana+Suit+UP" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+        <div class="reveal">
+          <h3>Opening Hours</h3>
+          <p>Mon-Sat: 9:00am - 7:00pm</p>
+          <p>Sun: 1:00pm - 6:00pm</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container split">
+        <div class="image-frame reveal">
+          <img src="assets/map-placeholder.svg" alt="Map placeholder" />
+        </div>
+        <div class="reveal">
+          <h2>Map</h2>
+          <p class="lede">Use the link below for directions to Dansoman High St.</p>
+          <a class="btn btn-dark" href="https://www.google.com/maps/search/Dansoman+High+St+Accra+Ghana+Suit+UP" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark">
+      <div class="container split">
+        <div class="reveal">
+          <h2>Send a message</h2>
+          <p class="lede">Tell us what you need and we'll reply with fitting details.</p>
+        </div>
+        <form class="form reveal" data-contact-form novalidate>
+          <label>
+            Name
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+            <div class="error" aria-live="polite"></div>
+          </label>
+          <label>
+            Phone / WhatsApp
+            <input type="tel" id="phone" name="phone" placeholder="+233" required />
+            <div class="error" aria-live="polite"></div>
+          </label>
+          <label>
+            Message
+            <textarea id="message" name="message" placeholder="Fitting, event, or suit style" required></textarea>
+            <div class="error" aria-live="polite"></div>
+          </label>
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <strong>Suit UP!</strong>
+      <div>Dansoman High St, Accra, Ghana</div>
+      <div>Phone/WhatsApp: +233 20 910 5097</div>
+      <div>Modern suits. Clean confidence.</div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">Back to top</button>
+  <div id="toast" class="toast" role="status" aria-hidden="true">Message sent. We'll be in touch.</div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
