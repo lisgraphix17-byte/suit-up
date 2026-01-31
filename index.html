@@ -16,7 +16,12 @@
   <header class="header">
     <div class="container">
       <a class="logo" href="index.html" aria-label="Suit UP! Home">SUIT UP!</a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Primary" data-nav>
         <a href="index.html">Home</a>
         <a href="collections.html">Collections</a>
         <a href="about.html">About</a>
@@ -24,6 +29,7 @@
       </nav>
     </div>
   </header>
+  <div class="nav-overlay" data-nav-overlay></div>
 
   <main id="main">
     <section class="hero section-dark">

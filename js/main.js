@@ -59,6 +59,57 @@
     });
   };
 
+  const initMobileNav = () => {
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('[data-nav]');
+    const overlay = document.querySelector('[data-nav-overlay]');
+    if (!toggle || !nav) return;
+
+    const openClass = 'nav-open';
+
+    const openMenu = () => {
+      document.body.classList.add(openClass);
+      toggle.setAttribute('aria-expanded', 'true');
+      toggle.setAttribute('aria-label', 'Close menu');
+    };
+
+    const closeMenu = () => {
+      document.body.classList.remove(openClass);
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open menu');
+    };
+
+    const toggleMenu = () => {
+      if (document.body.classList.contains(openClass)) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
+    };
+
+    toggle.addEventListener('click', toggleMenu);
+
+    if (overlay) {
+      overlay.addEventListener('click', closeMenu);
+    }
+
+    nav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        closeMenu();
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 768) {
+        closeMenu();
+      }
+    });
+  };
+
   const initContactForm = () => {
     const form = document.querySelector('[data-contact-form]');
     if (!form) return;
@@ -129,6 +180,7 @@
     setActiveNav();
     initReveal();
     initBackToTop();
+    initMobileNav();
     initContactForm();
   });
 })();
